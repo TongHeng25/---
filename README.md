@@ -38,13 +38,14 @@
 - **核心架构**：
   - EdgeConv：提取顶点局部几何特征  
   - Joint Encoder：编码关节位置  
-  - 相对位置编码：建模顶点-关节间关系  
+  - RGMHA：相对几何多头注意力建模顶点-关节间关系  
   - Transformer 融合：多头注意力融合顶点特征、关节特征和点云全局特征  
   - 权重预测：输出每个顶点的权重分布  
 
 ---
 
 ## 📂 代码结构
+```bash
 jittor-comp-human-main/
 ├── model/                    # 核心模型实现
 ├── models/                   # 模型工厂和接口
@@ -55,6 +56,7 @@ jittor-comp-human-main/
 ├── predict/                  # 预测结果
 └── \*.py                      # 训练和预测脚本
 
+```
 
 ### 核心模型文件
 - **udt.py**  
